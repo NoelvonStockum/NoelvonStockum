@@ -2,8 +2,8 @@
 
 I've been into computers and then programming for as long as I can remember. My journey began in computer games and modding, but quickly turned into small-scale server administration and from playing around to properly studying IT.
 
-🔭 &nbsp;I'm currently working on **my bachelor thesis on edge-native applications**  
-🌱 &nbsp;I'm currently learning **react &amp; express**
+🔭 &nbsp;I'm currently working on **a Game-Development Project**  
+🌱 &nbsp;I'm currently learning **Unity &amp; C#**
 
 ### 🛠️ Tech Stack
 
